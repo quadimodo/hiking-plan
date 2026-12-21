@@ -1,0 +1,14 @@
+{
+  "name": "liriver-2027-newyear",
+  "version": "1.0.0",
+  "revision": "d60e291ea1c2a4ae627850be34d1f7bdf2619037",
+  "revisionShort": "d60e291",
+  "builtAt": "2026-12-21T07:28:33Z",
+  "file": "index.html",
+  "bytes": 895190,
+  "sha256": "a380d20db5a2063574b04aeea437bc67475ab97f2529b38ac9150ac3169f5fb1",
+  "inputs": {
+    "route.json": "51d190bc79b9e32369f0281ee84581d482f7713e1774091128cb843d4ed9c03f",
+    "map_z11.png": "481a3d19a48d90009ee0f147f0c5b0f5d0fcf4a347e4a1990bcc355ebefdc665"
+  }
+}
