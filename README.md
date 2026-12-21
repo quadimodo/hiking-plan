@@ -2,7 +2,7 @@
 
 2027 年元旦（2026.12.31 夜—2027.01.03）桂林—漓江—阳朔徒步的**离线单文件交互行程站**。武汉 4 人走 A「首尾连穿」主线；深圳 1–2 人不要求走全程，作为机动汇合组，可在 D1 追线、D2 跟精华到兴坪后乘接应车去酒店、D3 自由安排/汇合。
 
-- 在线站点：<https://quadimodo.github.io/hiking-plan/>
+- 在线站点（首次需由仓库管理员启用 Pages，见[部署说明](#部署说明)）：<https://quadimodo.github.io/hiking-plan/>
 - 自动构建：[Build & Publish](https://github.com/quadimodo/hiking-plan/actions/workflows/publish.yml)
 - 版本发布：<https://github.com/quadimodo/hiking-plan/releases>
 - 当前版本：见 [`VERSION`](VERSION)，变更记录见 [`CHANGELOG.md`](CHANGELOG.md)
@@ -98,6 +98,8 @@ python3 src/check.py dist/index.html --version "$(tr -d '[:space:]' < VERSION)"
 ## 部署说明
 
 站点为单页静态文件，页面不加载任何外部脚本、样式或远程图片（外链仅为可点击的信息来源）；适合直接放到 GitHub Pages。首次启用 Pages 时，如仓库设置尚未开启，请在 **Settings → Pages → Build and deployment** 选择 **Deploy from a branch**，分支 `gh-pages`、目录 `/ (root)` 保存即可。启用后每次 `main` 或标签构建会由 CI 更新 `gh-pages`。
+
+> 为什么需要这一步：`GITHUB_TOKEN` 不能调用「创建 Pages 站点」的管理员接口，即使 workflow 已申请 `pages: write`。流水线会尽力尝试启用；若仍返回 404，会在运行摘要中输出 `Enable GitHub Pages` 警告，但构建与 `gh-pages` 发布仍保持成功。管理员手动选择一次 `gh-pages / (root)` 后无需再操作，后续 CI 自动覆盖该分支。
 
 如 Pages 设置改由 GitHub Actions 部署（`build_type=workflow`），需要同步把工作流发布步骤切换为 Pages artifact 方式；本仓库当前按分支方式设计。
 
