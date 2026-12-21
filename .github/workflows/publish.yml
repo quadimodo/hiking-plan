@@ -16,6 +16,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
+  GH_REPO: ${{ github.repository }}
   SITE_SLUG: liriver-2027-newyear
   PYTHON_VERSION: '3.12'
 
