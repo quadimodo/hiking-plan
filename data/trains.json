@@ -1,0 +1,2030 @@
+{
+  "shenzhen-to-guilin/2027-01-01": [
+    {
+      "train": "T2896",
+      "dep": "深圳北",
+      "depTime": "07:44",
+      "arr": "桂林",
+      "arrTime": "12:54",
+      "duration": "5小时10分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 389.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 604.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 1092,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 389.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T2896",
+      "dep": "深圳北",
+      "depTime": "07:44",
+      "arr": "桂林北",
+      "arrTime": "13:08",
+      "duration": "5小时24分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 392,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 608.5,
+          "status": "limited",
+          "text": "2张"
+        },
+        "商务座": {
+          "price": 1099.5,
+          "status": "limited",
+          "text": "2张"
+        },
+        "无座": {
+          "price": 392,
+          "status": "in_stock",
+          "text": "有票"
+        }
+      }
+    },
+    {
+      "train": "T2244",
+      "dep": "深圳北",
+      "depTime": "09:25",
+      "arr": "桂林西",
+      "arrTime": "12:43",
+      "duration": "3小时18分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 286.5,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "一等座": {
+          "price": 419.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 817.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 286.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T8",
+      "dep": "深圳北",
+      "depTime": "10:27",
+      "arr": "桂林西",
+      "arrTime": "13:18",
+      "duration": "2小时51分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 274.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 419.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 817.5,
+          "status": "waitlist",
+          "text": "候补"
+        }
+      }
+    },
+    {
+      "train": "T908",
+      "dep": "深圳北",
+      "depTime": "11:37",
+      "arr": "桂林西",
+      "arrTime": "14:16",
+      "duration": "2小时39分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 309.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 457.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 941.5,
+          "status": "waitlist",
+          "text": "候补"
+        }
+      }
+    },
+    {
+      "train": "T2904",
+      "dep": "深圳北",
+      "depTime": "11:46",
+      "arr": "桂林北",
+      "arrTime": "14:40",
+      "duration": "2小时54分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 286.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 439.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 861.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 286.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T98",
+      "dep": "深圳北",
+      "depTime": "12:18",
+      "arr": "桂林西",
+      "arrTime": "15:00",
+      "duration": "2小时42分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 309.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 476.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 941.5,
+          "status": "waitlist",
+          "text": "候补"
+        }
+      }
+    },
+    {
+      "train": "T2908",
+      "dep": "深圳北",
+      "depTime": "12:52",
+      "arr": "桂林北",
+      "arrTime": "15:55",
+      "duration": "3小时3分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 298.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 458.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 861.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 298.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T10",
+      "dep": "深圳北",
+      "depTime": "14:32",
+      "arr": "桂林西",
+      "arrTime": "17:43",
+      "duration": "3小时11分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 274.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 419.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 817.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 274.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T2932",
+      "dep": "深圳北",
+      "depTime": "15:26",
+      "arr": "桂林北",
+      "arrTime": "18:32",
+      "duration": "3小时6分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 298.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 439.5,
+          "status": "limited",
+          "text": "2张"
+        },
+        "商务座": {
+          "price": 902.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 298.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T3742",
+      "dep": "深圳北",
+      "depTime": "16:28",
+      "arr": "桂林北",
+      "arrTime": "19:58",
+      "duration": "3小时30分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 286.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 437.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 788.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 286.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T3742",
+      "dep": "深圳北",
+      "depTime": "16:28",
+      "arr": "桂林",
+      "arrTime": "20:12",
+      "duration": "3小时44分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 292.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 447.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 807,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 292.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T2962",
+      "dep": "深圳北",
+      "depTime": "17:43",
+      "arr": "桂林北",
+      "arrTime": "21:10",
+      "duration": "3小时27分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 275.5,
+          "status": "in_stock",
+          "text": "有票"
+        },
+        "一等座": {
+          "price": 420.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 778.5,
+          "status": "limited",
+          "text": "8张"
+        },
+        "无座": {
+          "price": 275.5,
+          "status": "in_stock",
+          "text": "有票"
+        }
+      }
+    },
+    {
+      "train": "K964",
+      "dep": "深圳北",
+      "depTime": "18:32",
+      "arr": "桂林西",
+      "arrTime": "21:18",
+      "duration": "2小时46分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 234,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 234,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "动卧": {
+          "price": 320,
+          "status": "in_stock",
+          "text": "有票"
+        }
+      }
+    }
+  ],
+  "guilin-to-shenzhen/2027-01-03": [
+    {
+      "train": "T3744",
+      "dep": "桂林",
+      "depTime": "09:37",
+      "arr": "深圳北",
+      "arrTime": "13:21",
+      "duration": "3小时44分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 303.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 465.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 884,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 303.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T3741",
+      "dep": "桂林北",
+      "depTime": "09:51",
+      "arr": "深圳北",
+      "arrTime": "13:21",
+      "duration": "3小时30分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 297.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 455.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 865.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 297.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T9",
+      "dep": "桂林西",
+      "depTime": "11:02",
+      "arr": "深圳北",
+      "arrTime": "14:04",
+      "duration": "3小时2分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 286.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 438.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 858.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 286.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T2931",
+      "dep": "桂林北",
+      "depTime": "11:54",
+      "arr": "深圳北",
+      "arrTime": "15:12",
+      "duration": "3小时18分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 298.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 458.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 902.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 298.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T97",
+      "dep": "桂林西",
+      "depTime": "12:41",
+      "arr": "深圳北",
+      "arrTime": "15:33",
+      "duration": "2小时52分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 309.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 476.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 941.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 309.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T907",
+      "dep": "桂林西",
+      "depTime": "13:46",
+      "arr": "深圳北",
+      "arrTime": "16:31",
+      "duration": "2小时45分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 309.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 438.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 941.5,
+          "status": "waitlist",
+          "text": "候补"
+        }
+      }
+    },
+    {
+      "train": "T2243",
+      "dep": "桂林西",
+      "depTime": "15:37",
+      "arr": "深圳北",
+      "arrTime": "18:41",
+      "duration": "3小时4分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 274.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 419.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 817.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 274.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T2243",
+      "dep": "桂林西",
+      "depTime": "15:37",
+      "arr": "福田",
+      "arrTime": "18:58",
+      "duration": "3小时21分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 282,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 428,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 833,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 282,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T7",
+      "dep": "桂林西",
+      "depTime": "15:43",
+      "arr": "深圳北",
+      "arrTime": "18:35",
+      "duration": "2小时52分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 274.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 419.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 817.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 274.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T2905",
+      "dep": "桂林北",
+      "depTime": "19:35",
+      "arr": "深圳北",
+      "arrTime": "22:47",
+      "duration": "3小时12分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 298.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 439.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 902.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 298.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T2903",
+      "dep": "桂林北",
+      "depTime": "15:09",
+      "arr": "深圳北",
+      "arrTime": "18:56",
+      "duration": "3小时47分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 286.5,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "一等座": {
+          "price": 401.5,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "商务座": {
+          "price": 778.5,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "无座": {
+          "price": 286.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    }
+  ],
+  "yangshuo-to-shenzhen/2027-01-03": [
+    {
+      "train": "T3741",
+      "dep": "阳朔",
+      "depTime": "10:20",
+      "arr": "深圳北",
+      "arrTime": "13:21",
+      "duration": "3小时1分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 263.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 400.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 766.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 263.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T9",
+      "dep": "阳朔",
+      "depTime": "11:25",
+      "arr": "深圳北",
+      "arrTime": "14:04",
+      "duration": "2小时39分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 255.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 388.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 761.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 255.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T2905",
+      "dep": "阳朔",
+      "depTime": "20:04",
+      "arr": "深圳北",
+      "arrTime": "22:47",
+      "duration": "2小时43分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 265.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 388.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 797.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 265.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    }
+  ],
+  "guilin-to-wuhan/2027-01-03": [
+    {
+      "train": "T3618",
+      "dep": "桂林北",
+      "depTime": "07:54",
+      "arr": "武汉",
+      "arrTime": "12:35",
+      "duration": "4小时41分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 382,
+          "status": "limited",
+          "text": "2张"
+        },
+        "一等座": {
+          "price": 612,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 1085,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 382,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T1462",
+      "dep": "桂林",
+      "depTime": "09:19",
+      "arr": "武汉",
+      "arrTime": "13:56",
+      "duration": "4小时37分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 384.5,
+          "status": "limited",
+          "text": "15张"
+        },
+        "一等座": {
+          "price": 616,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 1092.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 384.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "G2066",
+      "dep": "桂林",
+      "depTime": "10:15",
+      "arr": "武汉",
+      "arrTime": "14:49",
+      "duration": "4小时34分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 384.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 616,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 1192.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 384.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T1546",
+      "dep": "桂林",
+      "depTime": "10:26",
+      "arr": "武汉",
+      "arrTime": "15:42",
+      "duration": "5小时16分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 399.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 640,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 1168.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 399.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T3592",
+      "dep": "桂林",
+      "depTime": "11:48",
+      "arr": "武汉",
+      "arrTime": "19:34",
+      "duration": "7小时46分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 422,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 680,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 1313.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 422,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T3592",
+      "dep": "桂林北",
+      "depTime": "12:04",
+      "arr": "武汉",
+      "arrTime": "19:34",
+      "duration": "7小时30分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 419.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 676,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 1306,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 419.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "G6",
+      "dep": "桂林",
+      "depTime": "12:45",
+      "arr": "武汉",
+      "arrTime": "16:38",
+      "duration": "3小时53分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 399.5,
+          "status": "limited",
+          "text": "8张"
+        },
+        "一等座": {
+          "price": 640,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 1168.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 399.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "N172",
+      "dep": "桂林北",
+      "depTime": "13:49",
+      "arr": "武昌",
+      "arrTime": "23:23",
+      "duration": "9小时34分",
+      "services": null,
+      "offers": {
+        "硬座": {
+          "price": 115,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 115,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "硬卧": {
+          "price": 200,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "软卧": {
+          "price": 312,
+          "status": "waitlist",
+          "text": "候补"
+        }
+      }
+    },
+    {
+      "train": "Z336",
+      "dep": "桂林北",
+      "depTime": "14:10",
+      "arr": "武昌",
+      "arrTime": "23:11",
+      "duration": "9小时1分",
+      "services": null,
+      "offers": {
+        "硬座": {
+          "price": 115,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 115,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "硬卧": {
+          "price": 200,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "软卧": {
+          "price": 312,
+          "status": "waitlist",
+          "text": "候补"
+        }
+      }
+    },
+    {
+      "train": "Z6",
+      "dep": "桂林北",
+      "depTime": "14:25",
+      "arr": "武昌",
+      "arrTime": "22:53",
+      "duration": "8小时28分",
+      "services": null,
+      "offers": {
+        "硬卧": {
+          "price": 200,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "软卧": {
+          "price": 312,
+          "status": "waitlist",
+          "text": "候补"
+        }
+      }
+    },
+    {
+      "train": "G312",
+      "dep": "桂林北",
+      "depTime": "14:37",
+      "arr": "武汉",
+      "arrTime": "18:32",
+      "duration": "3小时55分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 397,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 636,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 1236,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 397,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T1480",
+      "dep": "桂林北",
+      "depTime": "15:37",
+      "arr": "武汉",
+      "arrTime": "20:30",
+      "duration": "4小时53分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 353,
+          "status": "in_stock",
+          "text": "有票"
+        },
+        "一等座": {
+          "price": 565,
+          "status": "in_stock",
+          "text": "有票"
+        },
+        "商务座": {
+          "price": 1082,
+          "status": "limited",
+          "text": "15张"
+        },
+        "无座": {
+          "price": 353,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T1430",
+      "dep": "桂林",
+      "depTime": "17:30",
+      "arr": "武汉",
+      "arrTime": "22:35",
+      "duration": "5小时5分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 384.5,
+          "status": "in_stock",
+          "text": "有票"
+        },
+        "一等座": {
+          "price": 616,
+          "status": "limited",
+          "text": "16张"
+        },
+        "商务座": {
+          "price": 1192.5,
+          "status": "limited",
+          "text": "3张"
+        },
+        "无座": {
+          "price": 384.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T1430",
+      "dep": "桂林北",
+      "depTime": "17:46",
+      "arr": "武汉",
+      "arrTime": "22:35",
+      "duration": "4小时49分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 382,
+          "status": "in_stock",
+          "text": "有票"
+        },
+        "一等座": {
+          "price": 612,
+          "status": "limited",
+          "text": "16张"
+        },
+        "商务座": {
+          "price": 1185,
+          "status": "limited",
+          "text": "3张"
+        },
+        "无座": {
+          "price": 382,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "V158",
+      "dep": "桂林北",
+      "depTime": "18:20",
+      "arr": "武昌",
+      "arrTime": "06:48",
+      "duration": "12小时28分",
+      "services": null,
+      "offers": {
+        "硬座": {
+          "price": 115,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 115,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "硬卧": {
+          "price": 200,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "软卧": {
+          "price": 312,
+          "status": "waitlist",
+          "text": "候补"
+        }
+      }
+    },
+    {
+      "train": "N6",
+      "dep": "桂林北",
+      "depTime": "20:10",
+      "arr": "武昌",
+      "arrTime": "05:22",
+      "duration": "9小时12分",
+      "services": null,
+      "offers": {
+        "硬座": {
+          "price": 115,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 115,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "硬卧": {
+          "price": 200,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "软卧": {
+          "price": 312,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "高级软卧": {
+          "price": 570,
+          "status": "waitlist",
+          "text": "候补"
+        }
+      }
+    },
+    {
+      "train": "Z286",
+      "dep": "桂林北",
+      "depTime": "21:03",
+      "arr": "武昌",
+      "arrTime": "05:52",
+      "duration": "8小时49分",
+      "services": null,
+      "offers": {
+        "硬卧": {
+          "price": 200,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "软卧": {
+          "price": 312,
+          "status": "waitlist",
+          "text": "候补"
+        }
+      }
+    },
+    {
+      "train": "V458",
+      "dep": "桂林北",
+      "depTime": "04:10",
+      "arr": "武昌",
+      "arrTime": "15:15",
+      "duration": "11小时5分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "硬座": {
+          "price": 115,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "无座": {
+          "price": 115,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "硬卧": {
+          "price": 200,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "软卧": {
+          "price": 312,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    }
+  ],
+  "wuhan-to-guilin/2026-12-31": [
+    {
+      "train": "Z5",
+      "dep": "武昌",
+      "depTime": "02:56",
+      "arr": "桂林北",
+      "arrTime": "11:15",
+      "duration": "8小时19分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "硬卧": {
+          "price": 200,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "软卧": {
+          "price": 312,
+          "status": "waitlist",
+          "text": "候补"
+        }
+      }
+    },
+    {
+      "train": "T1429",
+      "dep": "武汉",
+      "depTime": "07:06",
+      "arr": "桂林北",
+      "arrTime": "11:54",
+      "duration": "4小时48分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 368,
+          "status": "in_stock",
+          "text": "有票"
+        },
+        "一等座": {
+          "price": 589,
+          "status": "in_stock",
+          "text": "有票"
+        },
+        "商务座": {
+          "price": 1185,
+          "status": "limited",
+          "text": "6张"
+        },
+        "无座": {
+          "price": 368,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T1429",
+      "dep": "武汉",
+      "depTime": "07:06",
+      "arr": "桂林",
+      "arrTime": "12:08",
+      "duration": "5小时2分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 370.5,
+          "status": "in_stock",
+          "text": "有票"
+        },
+        "一等座": {
+          "price": 593,
+          "status": "in_stock",
+          "text": "有票"
+        },
+        "商务座": {
+          "price": 1192.5,
+          "status": "limited",
+          "text": "12张"
+        },
+        "无座": {
+          "price": 370.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "Z335",
+      "dep": "武昌",
+      "depTime": "07:09",
+      "arr": "桂林北",
+      "arrTime": "15:55",
+      "duration": "8小时46分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "硬座": {
+          "price": 115,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 115,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "硬卧": {
+          "price": 200,
+          "status": "limited",
+          "text": "4张"
+        },
+        "软卧": {
+          "price": 312,
+          "status": "limited",
+          "text": "4张"
+        }
+      }
+    },
+    {
+      "train": "Z285",
+      "dep": "武昌",
+      "depTime": "08:33",
+      "arr": "桂林北",
+      "arrTime": "16:36",
+      "duration": "8小时3分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "硬卧": {
+          "price": 200,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "软卧": {
+          "price": 312,
+          "status": "limited",
+          "text": "1张"
+        }
+      }
+    },
+    {
+      "train": "T3591",
+      "dep": "武汉",
+      "depTime": "09:29",
+      "arr": "桂林北",
+      "arrTime": "16:51",
+      "duration": "7小时22分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 442.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 729,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 1357,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 442.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T3591",
+      "dep": "武汉",
+      "depTime": "09:29",
+      "arr": "桂林",
+      "arrTime": "17:05",
+      "duration": "7小时36分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 445,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 733,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 1364.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 445,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T1479",
+      "dep": "武汉",
+      "depTime": "09:36",
+      "arr": "桂林北",
+      "arrTime": "14:52",
+      "duration": "5小时16分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 353,
+          "status": "in_stock",
+          "text": "有票"
+        },
+        "一等座": {
+          "price": 565,
+          "status": "in_stock",
+          "text": "有票"
+        },
+        "商务座": {
+          "price": 1082,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 353,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "N5",
+      "dep": "武昌",
+      "depTime": "10:55",
+      "arr": "桂林北",
+      "arrTime": "20:01",
+      "duration": "9小时6分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "硬座": {
+          "price": 115,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 115,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "硬卧": {
+          "price": 200,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "软卧": {
+          "price": 312,
+          "status": "limited",
+          "text": "1张"
+        },
+        "高级软卧": {
+          "price": 570,
+          "status": "waitlist",
+          "text": "候补"
+        }
+      }
+    },
+    {
+      "train": "T1545",
+      "dep": "武汉",
+      "depTime": "11:42",
+      "arr": "桂林",
+      "arrTime": "16:27",
+      "duration": "4小时45分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "二等座": {
+          "price": 399.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 640,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 1168.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 399.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T1461",
+      "dep": "武汉",
+      "depTime": "12:42",
+      "arr": "桂林北",
+      "arrTime": "17:49",
+      "duration": "5小时7分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 382,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 612,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 1085,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 382,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "G2065",
+      "dep": "武汉",
+      "depTime": "14:32",
+      "arr": "桂林北",
+      "arrTime": "19:32",
+      "duration": "5小时",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 382,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 612,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 1082,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 382,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "G2065",
+      "dep": "武汉",
+      "depTime": "14:32",
+      "arr": "桂林",
+      "arrTime": "19:47",
+      "duration": "5小时15分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 384.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 616,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "商务座": {
+          "price": 1089.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 384.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "G5",
+      "dep": "武汉",
+      "depTime": "15:14",
+      "arr": "桂林",
+      "arrTime": "19:03",
+      "duration": "3小时49分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 399.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 640,
+          "status": "limited",
+          "text": "2张"
+        },
+        "商务座": {
+          "price": 1168.5,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 399.5,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "T3617",
+      "dep": "武汉",
+      "depTime": "17:53",
+      "arr": "桂林北",
+      "arrTime": "22:36",
+      "duration": "4小时43分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 382,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "一等座": {
+          "price": 612,
+          "status": "limited",
+          "text": "3张"
+        },
+        "商务座": {
+          "price": 1085,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "无座": {
+          "price": 382,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "V157",
+      "dep": "武昌",
+      "depTime": "23:56",
+      "arr": "桂林北",
+      "arrTime": "11:04",
+      "duration": "11小时8分",
+      "services": null,
+      "offers": {
+        "硬座": {
+          "price": 115,
+          "status": "limited",
+          "text": "12张"
+        },
+        "无座": {
+          "price": 115,
+          "status": "limited",
+          "text": "2张"
+        },
+        "硬卧": {
+          "price": 200,
+          "status": "waitlist",
+          "text": "候补"
+        },
+        "软卧": {
+          "price": 312,
+          "status": "waitlist",
+          "text": "候补"
+        }
+      }
+    },
+    {
+      "train": "N171",
+      "dep": "武昌",
+      "depTime": "06:09",
+      "arr": "桂林北",
+      "arrTime": "15:32",
+      "duration": "9小时23分",
+      "services": [
+        "morning"
+      ],
+      "offers": {
+        "硬座": {
+          "price": 115,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "无座": {
+          "price": 115,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "硬卧": {
+          "price": 200,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "软卧": {
+          "price": 312,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "G309",
+      "dep": "武汉",
+      "depTime": "13:01",
+      "arr": "桂林北",
+      "arrTime": "16:58",
+      "duration": "3小时57分",
+      "services": null,
+      "offers": {
+        "二等座": {
+          "price": 397,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "一等座": {
+          "price": 636,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "商务座": {
+          "price": 1236,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "无座": {
+          "price": 397,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    },
+    {
+      "train": "V457",
+      "dep": "武昌",
+      "depTime": "17:39",
+      "arr": "桂林北",
+      "arrTime": "04:08",
+      "duration": "10小时29分",
+      "services": null,
+      "offers": {
+        "硬座": {
+          "price": 115,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "无座": {
+          "price": 115,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "硬卧": {
+          "price": 200,
+          "status": "sold_out",
+          "text": "售罄"
+        },
+        "软卧": {
+          "price": 312,
+          "status": "sold_out",
+          "text": "售罄"
+        }
+      }
+    }
+  ]
+}
