@@ -1,0 +1,174 @@
+name: Build & Publish
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  SITE_SLUG: liriver-2027-newyear
+  PYTHON_VERSION: '3.12'
+
+jobs:
+  build:
+    name: Build, check & publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: write
+    outputs:
+      version: ${{ steps.meta.outputs.version }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      - name: Set up Python
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Resolve version metadata
+        id: meta
+        shell: bash
+        run: |
+          set -euo pipefail
+          file_version="$(tr -d '[:space:]' < VERSION)"
+          version="$file_version"
+          if [[ "${GITHUB_REF_TYPE}" == "tag" ]]; then
+            tag_version="${GITHUB_REF_NAME#v}"
+            if [[ "$tag_version" != "$file_version" ]]; then
+              echo "::error title=Version mismatch::Tag ${GITHUB_REF_NAME} does not match VERSION ${file_version}."
+              exit 1
+            fi
+            version="$tag_version"
+          fi
+          sha7="${GITHUB_SHA:0:7}"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "sha7=$sha7" >> "$GITHUB_OUTPUT"
+          echo "Site ${SITE_SLUG} v${version} (${sha7})"
+
+      - name: Build single-file site
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}
+        run: |
+          set -euo pipefail
+          python3 src/build.py --version "$VERSION" --revision "$GITHUB_SHA"
+          python3 src/check.py dist/index.html --version "$VERSION" --revision "$GITHUB_SHA"
+
+      - name: Stage deployment and release artifacts
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}
+          SHA7: ${{ steps.meta.outputs.sha7 }}
+        run: |
+          set -euo pipefail
+          mkdir -p _site release
+          cp dist/index.html _site/index.html
+          cp dist/build-info.json _site/build-info.json
+          printf '%s v%s (%s)\n' "$SITE_SLUG" "$VERSION" "$SHA7" > _site/version.txt
+          touch _site/.nojekyll
+          if [[ "${GITHUB_REF_TYPE}" == "tag" ]]; then
+            cp dist/index.html "release/${SITE_SLUG}-v${VERSION}.html"
+          fi
+          find _site release -maxdepth 2 -type f -print | sort
+
+      - name: Upload site artifact
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: site-v${{ steps.meta.outputs.version }}
+          path: _site/
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Upload versioned release asset
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: release-v${{ steps.meta.outputs.version }}
+          path: release/
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Publish to gh-pages branch
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')))
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.meta.outputs.version }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          publish_dir="$(mktemp -d)"
+          cp -R _site/. "$publish_dir/"
+          cd "$publish_dir"
+          git init -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "deploy(${SITE_SLUG}): v${VERSION} (${GITHUB_SHA:0:7})"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push --force origin gh-pages
+
+      - name: Ensure Pages publishing source (best effort)
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')))
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          echo '{"build_type":"legacy","source":{"branch":"gh-pages","path":"/"}}' > /tmp/pages.json
+          if gh api "repos/${GITHUB_REPOSITORY}/pages" >/dev/null 2>&1; then
+            echo "GitHub Pages is already configured."
+            gh api "repos/${GITHUB_REPOSITORY}/pages" --jq '"source=\(.source.branch // .build_type) path=\(.source.path // "-") url=\(.html_url)"'
+            exit 0
+          fi
+          if gh api --method POST "repos/${GITHUB_REPOSITORY}/pages" --input /tmp/pages.json >/dev/null 2>&1; then
+            echo "GitHub Pages enabled from gh-pages branch."
+            exit 0
+          fi
+          echo "::warning title=Enable GitHub Pages::Open Settings -> Pages -> Build and deployment and select Deploy from a branch: gh-pages / (root)."
+          exit 0
+
+  release:
+    name: GitHub Release (tags)
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Download versioned asset
+        uses: actions/download-artifact@v8.0.2
+        with:
+          name: release-v${{ needs.build.outputs.version }}
+          path: release
+
+      - name: Create or update GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.build.outputs.version }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          asset="$(find release -maxdepth 1 -name '*.html' -type f -print -quit)"
+          test -s "$asset"
+          echo "Release asset: $asset"
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" "$asset" --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" "$asset" \
+              --verify-tag \
+              --title "漓江元旦徒步 ${GITHUB_REF_NAME}" \
+              --notes "自动构建的离线单页行程 ${SITE_SLUG} v${VERSION}。来源提交 ${GITHUB_SHA}；在线版 https://quadimodo.github.io/hiking-plan/ 。"
+          fi
+          gh release view "$GITHUB_REF_NAME" --json tagName,name,url,assets --jq '{tag:.tagName,name:.name,url:.url,assets:[.assets[].name]}'
